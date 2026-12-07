@@ -1,0 +1,20 @@
+{
+  "name": "EzioInVault",
+  "primary": "#f7ca31",
+  "primaryText": "#55301e",
+  "primaryContainer" : "#ffffff",
+  "secondary":"#bd7a36",
+  "surface": "#2c1106",
+  "surfaceText": "#f7ca31",
+  "surfaceVariant": "#000000",
+  "surfaceVariantText" : "#ffffff",
+  "surfaceTint": "#000000",
+  "background": "#666666",
+  "backgroundText": "#000000",
+  "outline": "#55301e",
+  "surfaceContainerLowest": "#0A0A0A",
+  "surfaceContainerLow": "#1E0F0C",
+  "surfaceContainer": "#2A0F04",
+  "surfaceContainerHigh": "#3B1606",
+  "surfaceContainerHighest": "#9F5317"
+}

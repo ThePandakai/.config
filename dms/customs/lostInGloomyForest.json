@@ -1,0 +1,16 @@
+{
+  "name": "Gloomy Forest",
+  "primary": "#aa9ebb",
+  "primaryText": "#d9c4ff",
+  "primaryContainer" : "#ffffff",
+  "secondary":"#ffffff",
+  "surface": "#272838",
+  "surfaceText": "#d9c4ff",
+  "surfaceVariant": "#000000",
+  "surfaceVariantText" : "#ffffff",
+  "surfaceTint": "#000000",
+  "background": "#666666",
+  "backgroundText": "#000000",
+  "outline": "#aa6ebb"
+}
+
